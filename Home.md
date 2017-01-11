@@ -1,7 +1,7 @@
 # MakeMeHandwriting wiki!
 
 ## Introduction
-MakeMeHandwriting (alias MMH) is my first SWIFT 3 (just Swift) App. It was a little challenge to develop MakeMeHandwriting in SWIFT 3. MakeMeHandwriting transform a text, typed by the user, in a handwriting text (PNG format). The user just have to type the text, touch the "Generate" Button and enjoy. The user will be able to share (email, sms, social network...) his image or do it again !
+MakeMeHandwriting (alias MMH) is my first SWIFT 3 (just Swift) App. It was a little challenge to develop MakeMeHandwriting in SWIFT 3. MakeMeHandwriting transform a text, typed by the user, in a handwriting text (PNG format). The user just have to type his text, choose the font and the color, and touch the "Generate" Button to enjoy. The user will be able to share (email, sms, social network...) his image or do it again !
 Development side, MMH use handwriting.io API. You have just to send your text with some parameters (font, color, size of the text and size of the image view) and it returns the image with the handwriting text.
 
 ## Technical choices
